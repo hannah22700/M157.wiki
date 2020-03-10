@@ -1,4 +1,3 @@
-# Lebeszyklus einer IT Lösung
 1. <span style="color: aquamarine">Bedarf </span>
      - Noch nicht vorhanden 
      - Leistungsanforderungen können nicht mehr erfüllt werden
