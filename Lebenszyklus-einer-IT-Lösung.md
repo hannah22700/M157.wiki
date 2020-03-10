@@ -15,4 +15,4 @@
 - **<span style="color: orange">Systemablösungsphase</span>**
 <br>
 <br>
-<img src="C:\Users\hannah.schelbert\OneDrive - Victorinox\M157\Lebenszyklus.jpg">
+<img src="Lebenszyklus.jpg">
