@@ -1,18 +1,18 @@
-1. <span style="color: aquamarine">Bedarf </span>
+1.Bedarf
      - Noch nicht vorhanden 
      - Leistungsanforderungen können nicht mehr erfüllt werden
-2. <span style="color: aquamarine">Recherche (Preis/Leistung) </span>
-3. <span style="color: aquamarine">Kauf </span>
-4. <span style="color: aquamarine">in Betriebnahme </span>
+2. Recherche (Preis/Leistung)
+3. Kauf 
+4. in Betriebnahme
      - Dantenübernahme 
      - Konfiguration
-5. <span style="color: hotpink">Nutzung /Betrieb </span>
-6. <span style="color: orange">Entsorgung </span>
+5. Nutzung /Betrieb
+6. Entsorgung
      - Daten löschen
 
-- **<span style="color: aquamarine">Projektierungsphase</span>**
-- **<span style="color: hotpink">Systemnutzungsphase</span>**
-- **<span style="color: orange">Systemablösungsphase</span>**
+- ** Punkt 1-4: Projektierungsphase**
+- ** Punkt 5: Systemnutzungsphase**
+- ** Punkt 6: Systemablösungsphase**
 <br>
 <br>
 <img src="https://github.com/hannah22700/M157/blob/master/Lebenszyklus.jpg">
