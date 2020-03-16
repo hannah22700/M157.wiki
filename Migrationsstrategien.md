@@ -14,7 +14,7 @@
 - Nutzen moderner Technologien und Methoden maximieren
 
 ### Beispiele
-- <a href="" >Chicken Little<a>
-- <a href="" >Database first<a>
-- <a href="" >Cold Turkey/Big Bang<a>
-- <a href="" >Butterfly<a>
+- <a href="https://github.com/hannah22700/M157/wiki/%22Chicken-Little%22--Strategie" >Chicken Little<a>
+- <a href="https://github.com/hannah22700/M157/wiki/Database-First" >Database first<a>
+- <a href="https://github.com/hannah22700/M157/wiki/Cold-Turkey---Big-Bang" >Cold Turkey/Big Bang<a>
+- <a href="https://github.com/hannah22700/M157/wiki/Butterfly-Parallelbetrieb" >Butterfly<a>
