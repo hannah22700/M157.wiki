@@ -1,0 +1,3 @@
+- exklusiv für Systeme mit defineirter Datenbankschnittstelle
+- Nachdem die Anwendungen migriert wurden, muss der Zugriff über Reverse Gateways gesichert seine
+- Migration der Datenbank ist der letzte Schritt
