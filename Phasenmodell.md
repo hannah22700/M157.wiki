@@ -1,28 +1,36 @@
 ## Phasenmodell
 - Projektidee
   - IT Management/Geschäftsleitung
-  - Abteilung (Buchhaltung/Produktion etc.)
+  - Abteilung (Buchhaltung/Produktion etc.)    
+
 - Vorstudie
   - Anforderungen klären
 - Entscheidung
-  - Projekt weiterverfolgen?
+  - Projekt weiterverfolgen?      
+
 - Hauptstudie Konzeption
   - Detail Analyse
   - Bau von Prototypen
   - Pflichtenheft
-  - Workshops
+  - Workshops      
+
 - Evaluation
-  - Software und Hardwarebeschaffung 
+  - Software und Hardwarebeschaffung       
+
 - Entscheidung
-  - Projekt weiterverfolgen?
+  - Projekt weiterverfolgen?      
+
 - Realisierung
   - Alles wird gebaut, Konfigurationen werden erarbeitet
   - Vorgehen nach geplantem Konzept
-  - Erste Tests (Testsystem)
+  - Erste Tests (Testsystem)       
+
 - Rahmenorganisation
-  - Beantragung von zusätzlichen ANforderungen (z.B Firewall, Stromt etc.)
+  - Beantragung von zusätzlichen ANforderungen (z.B Firewall, Stromt etc.)      
+
 - Implementation
-  - Realisierung auf Produktivsystem
+  - Realisierung auf Produktivsystem      
+
 - Abnahme
   - Abschluss des Projektes
   - Vergleich mit Anofrderungen
