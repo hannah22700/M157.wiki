@@ -1,0 +1,10 @@
+- komplette Neuentwicklung des Systems
+- Altes System und neues System laufen paralell während der Testphase des neuen Systems
+- Zeitpunkt X wird das alte System deaktiviert und das neue beginnt die Arbeit
+- durch den Zeitaufwand einer neu Entwicklung, kann es sein das währenddessen im alten System Änderungen vorgenommen werden. Diese müssen ebenfalls übernommmen werden. Das ist konstenintensiv udn fehleranfällig
+- Altsysteme haben oft keine Dokuemtnation udn nur den SOurce Code. Ebenfalls ist der Original Entwickler oft nicht mehr verfügbar. Das macht das migrieren schwierig. 
+- Sebstmodifizierte Code kann Probleme bereiten
+- Nicht dokumentierte Abhängigkeiten zu anderen Systemen, sind oft nicht bekannt/dokumentiert
+- Oft ist die Masse an Daten zu gross und das migirieren würde sehr lange dauern. Während dieser Zeit könnte das System nicht verwendet werden
+- Management ist extrem schwierig
+- Plan für die Entwicklugn kann kaum eingehalten werden, die Feritgstellung des Systems kan nisch so extrem verzögern.
