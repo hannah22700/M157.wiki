@@ -24,7 +24,7 @@
   - Get-Response 
     - Empfängt die Antwort auf ein vorab gesendetes Paket
 
-<img src="SNMP.png">
+<img src="https://github.com/hannah22700/M157/blob/master/SNMP.png">
 
 ### Related
 <a href="https://github.com/hannah22700/M157/wiki/OID">OID</a><br>
