@@ -27,5 +27,5 @@
 <img src="SNMP.png">
 
 ### Related
-<a href="">OID</a><br>
-<a href="">MIB</a>
+<a href="https://github.com/hannah22700/M157/wiki/OID">OID</a><br>
+<a href="https://github.com/hannah22700/M157/wiki/MIB">MIB</a>
