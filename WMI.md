@@ -1,0 +1,20 @@
+- Windows Management Instrumentation
+- Microsoft Implementierung von CIM
+- Ermöglicht Zugriff auf beinahe Einstellungen von WIndows Systemen
+- Besteht aus mehreren Programmen und Datenbanken
+- Dreischichtig aufgebaut 
+  - Provider 
+    - Softwareagenten welche Informationen an den CIM Objekt Manager weiterleiten
+    - Managementinformationen werden aus verschiedenen Datenquellen über verschiedenen Software Schnittstellen extrahiert
+  - CIM Object Manager
+    - WinMgmt
+    - Verfügt über eigenens Repository
+    - Speichert Informationen in Klassen
+      - Speichert dafür zuständigen Provider
+    - Verwaltet Anfragen und bestimmt den dafür zuständigen Provider
+  - Konsumenten
+    - Managementlösungen (z.B SCCM)
+    - einfache Script-Jobs
+    - direkter Zugriff über WMIC
+    - brauchen dank CIMOM keine Informationen über Provider 
+- Können über WMIC verwaltet werden
