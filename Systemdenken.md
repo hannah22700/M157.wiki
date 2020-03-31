@@ -99,7 +99,7 @@
   - Minimierung der Schnittstellen
   - Abstimmung mit dem Auftraggeber
 - Optimale System Grenze:
-<img src="opsys.jpj">
+<img src="https://github.com/hannah22700/M157/blob/master/opsys.jpg">
 
 #### E: Einflussgrösse ermitteln
 - Faktoren die nicht Lenkbar sind
@@ -128,7 +128,7 @@
 - Unter/Teilsystem untersuchen und analysieren bis es keine Blackbox mehr ist 
 - Man weiss was im System passiert, was gut läuft und was schlecht
 - Hilfreich kann der Organistationswürfel sein
-<img src="organisationswürfel.png">
+<img src="https://github.com/hannah22700/M157/blob/master/Organisationsw%C3%BCrfel.png">
   
 #### G: Gemeinsamkeiten ermitteln
 - wiederholende Ähnlichkeiten identifizieren (Strukturen)
@@ -145,7 +145,7 @@
       - Für alle Arten von Systemen geeignet
       - Situationsanaly, Schwach-/Starstellen-Analyse, Ursache-Wirkungs-Vernetzung, Darstellung organsiatorisscher Abläufe
     - Beispiel:
-      - <img src="bubblechart.png">
+      - <img src="https://github.com/hannah22700/M157/blob/master/bubblechart.png">
   #### Rich Picture
     - Detailierte visuelle Darstellung der ersten Erkundung des Problemfelds
     - System, Kontext und Systemumgebung werden mit eindeutigen grafischen Elementen visualisiert 
@@ -154,7 +154,7 @@
       - Einfach verständlich gut für Diskussion mit Stakeholdern
       - Kann Kommunikation vereinfachen
     - Beispiel
-      - <img src="richpicture.png">
+      - <img src="https://github.com/hannah22700/M157/blob/master/richpicture.png">
   #### Prozesslandkarte
     - Zeigt Geschäftsprozesse eines Unternehmens
     - Gibt Auskunft darüber Welche Aufgaben als Prozess organiseirt werden, wie Prozesse verknüpft sind und zu welcher kategorie sie gehören
@@ -165,7 +165,7 @@
       - Zeigt Prozessmodelierung auf oberster Abstraktionsebene
       - Macht als strategisches Instruem die Einbindung des Projekts in die Unternehmensarchitektur sichtbar
     - Beispiel:
-      - <img src="process">
+      - <img src="https://github.com/hannah22700/M157/blob/master/process.png">
   #### Prozesskontextdiagramm
     - Ausschnitt einer Prozess Lnadkarte
     - Darstellung ist gleich wie Prozesslandkarte
@@ -174,14 +174,14 @@
        - Macht Verflechtung zwischen Prozessen sichtbar sichtbar
        - Kann zur Problemerkennung eingesetzt werden
      - Beispiel: 
-       - <img src="process2.png">
+       - <img src="https://github.com/hannah22700/M157/blob/master/process2.png">
   #### Ereignisliste
     - Stellt Prozessergebnisse in Beziehung zu den ursächliche Ereignissen
     - Anwendung:
        - Festhalten der Ziele des Systems die einfach verständlich ist
        - Kann für die Verdeutlichung der Funktionalität des Systems verwendet werden. 
     - Beispiel:
-      - <img src="ereignis.png">
+      - <img src="https://github.com/hannah22700/M157/blob/master/ereignis.png">
   #### Organigramm
     - Stellt Aufbau Organisation eines Unternehmen dar
     - Beziehungen stellen Unterstellungsverhältnisse dar
@@ -195,11 +195,11 @@
        - Überblick über Gliederung der Funktion
        - Zuordung der Funktionen zu Geschäftsbereichen
     - Beispiel:
-       - <img src="funktion.png">
+       - <img src="https://github.com/hannah22700/M157/blob/master/funktion.png">
   #### ICT Landkarte 
     - Zeigt Menge aller System die in einem Unternehmen zum Einsatz kommen 
     - Anwendung:
        - Hilfsmittel für Situationsanalyse
        - Übersicht IT-Systeme und Applikationen
     - Beispiel:
-       - <img src="ict">
+       - <img src="https://github.com/hannah22700/M157/blob/master/ict.png">
